@@ -1,0 +1,31 @@
+{
+  "name": "TESTE · Estudos TJ-SP",
+  "short_name": "TESTE TJ",
+  "description": "Revisão espaçada por lacunas para o concurso TJ-SP. Funciona offline; os dados ficam no aparelho.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1f45c4",
+  "theme_color": "#1f45c4",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./"
+}
